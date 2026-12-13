@@ -1,0 +1,47 @@
+.approach-section {
+  position: relative;
+  min-height: 620px;
+  background-color: #1e293b;
+  background-image: url("/images/approach/bg-image.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.approach-card {
+  max-width: 720px;
+  background-color: rgba(74, 132, 184, 0.36);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 18px;
+  padding: 52px 44px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.approach-card h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.approach-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 28px;
+}
+
+.approach-btn {
+  display: inline-block;
+  padding: 10px 26px;
+  background-color: #ffffff;
+  color: #112233;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}

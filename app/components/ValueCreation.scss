@@ -1,0 +1,172 @@
+.value-section {
+  background-color: #c7e3f7;
+  padding: 80px 0 100px;
+}
+
+.value-heading {
+  font-size: 38px;
+  font-weight: 700;
+  color: #112233;
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.value-diagram {
+  position: relative;
+  max-width: 960px;
+  min-height: 540px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.value-ring-outer {
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background-color: rgba(147, 200, 238, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.value-ring-inner {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background-color: #9ecfee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.value-center-logo {
+  width: 110px;
+  height: auto;
+}
+
+.value-item {
+  position: absolute;
+  width: 250px;
+  background-color: #8bc4ef;
+  border-radius: 12px;
+  padding: 18px 20px;
+  color: #112233;
+}
+
+.value-item h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.value-item p {
+  font-size: 12px;
+  line-height: 1.45;
+  color: #1e3a5f;
+  margin: 0;
+}
+
+.value-num {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #112233;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(17, 34, 51, 0.12);
+}
+
+.pos-1 {
+  top: 20px;
+  right: 80px;
+}
+
+.pos-1 .value-num {
+  left: -15px;
+}
+
+.pos-2 {
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+.pos-2 .value-num {
+  left: -15px;
+}
+
+.pos-3 {
+  bottom: 20px;
+  right: 80px;
+}
+
+.pos-3 .value-num {
+  left: -15px;
+}
+
+.pos-4 {
+  bottom: 20px;
+  left: 80px;
+}
+
+.pos-4 .value-num {
+  right: -15px;
+}
+
+.pos-5 {
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+
+.pos-5 .value-num {
+  right: -15px;
+}
+
+.pos-6 {
+  top: 20px;
+  left: 80px;
+}
+
+.pos-6 .value-num {
+  right: -15px;
+}
+
+@media (max-width: 991px) {
+  .value-diagram {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    min-height: auto;
+  }
+
+  .value-ring-outer {
+    display: none;
+  }
+
+  .value-item {
+    position: relative;
+    width: 100%;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    transform: none;
+  }
+
+  .value-item .value-num {
+    position: static;
+    transform: none;
+    margin-bottom: 10px;
+  }
+}

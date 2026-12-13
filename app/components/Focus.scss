@@ -1,0 +1,73 @@
+.focus-section {
+  background: linear-gradient(to bottom, #ecf2ff 80%, #ffffff 80%);
+  padding: 80px 0;
+}
+
+.focus-label {
+  font-weight: 700;
+  color: #112233;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.focus-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.focus-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #f97316;
+  display: inline-block;
+}
+
+.focus-heading {
+  font-size: 38px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.focus-card {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(17, 34, 51, 0.08);
+  padding: 64px 28px 36px;
+  text-align: center;
+  height: 100%;
+
+  h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+
+  p {
+    color: #5b6777;
+    margin: 0;
+  }
+}
+
+.focus-icon {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 80px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  padding: 12px;
+  box-shadow: 0 4px 14px rgba(17, 34, 51, 0.1);
+}

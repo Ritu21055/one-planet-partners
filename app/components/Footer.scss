@@ -1,0 +1,147 @@
+.footer-wrap {
+  background-color: #e2ece9;
+}
+
+.site-footer {
+  position: relative;
+  border-top-left-radius: 50% 60px;
+  border-top-right-radius: 50% 60px;
+  background-color: #4f8ec1;
+  background-image: linear-gradient(
+      rgba(82, 152, 206, 0.82),
+      rgba(65, 134, 192, 0.88)
+    ),
+    url("/images/footer/footer-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 100px 0 40px;
+}
+
+.footer-logo {
+  width: 110px;
+  height: auto;
+}
+
+.footer-headline {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: 24px;
+}
+
+.footer-headline .eyebrow-dot {
+  margin-top: 14px;
+  flex-shrink: 0;
+}
+
+.footer-btn {
+  display: inline-block;
+  margin-left: 22px;
+  padding: 10px 26px;
+  background-color: #7cd49c;
+  color: #112233;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.footer-middle {
+  margin-top: 88px !important;
+}
+
+.footer-row {
+  display: grid;
+  grid-template-columns: 110px 24px 1fr;
+  align-items: center;
+  padding: 16px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-row span:last-child {
+  text-align: right;
+}
+
+.footer-row:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.footer-row-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-row-label img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.footer-row-arrow {
+  text-align: center;
+  opacity: 0.8;
+}
+
+.footer-address-box {
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 18px 0 22px;
+}
+
+.footer-address-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.footer-address-title img {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.footer-address-title h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.footer-address-box p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 18px 27px;
+  max-width: 420px;
+}
+
+.footer-dir-btn {
+  display: inline-block;
+  margin-left: 27px;
+  padding: 9px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 64px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+}

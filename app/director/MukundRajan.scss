@@ -1,0 +1,106 @@
+.leader-detail-section {
+  min-height: 100vh;
+  background-color: #edf3fb;
+  padding: 72px 0;
+}
+
+.leader-detail-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+
+.leader-detail-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #f97316;
+}
+
+.leader-detail-heading {
+  font-size: 38px;
+  font-weight: 700;
+  color: #112233;
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.leader-detail-wrapper {
+  position: relative;
+}
+
+.leader-close-btn {
+  position: absolute;
+  top: -35px;
+  right: -35px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #112233;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(17, 34, 51, 0.1);
+}
+
+.leader-detail-card {
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 36px;
+  box-shadow: 0 12px 32px rgba(17, 34, 51, 0.08);
+}
+
+.leader-detail-photo {
+  width: 100%;
+  height: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 14px;
+  background-color: #e6eef6;
+}
+
+.leader-detail-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.leader-detail-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #112233;
+  margin: 0 0 4px;
+}
+
+.leader-detail-header p {
+  color: #f97316;
+  font-size: 15px;
+  margin: 0;
+}
+
+.leader-linkedin {
+  width: 24px;
+  height: 24px;
+}
+
+.leader-detail-bio {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.leader-detail-bio:last-child {
+  margin-bottom: 0;
+}
