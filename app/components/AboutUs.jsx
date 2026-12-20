@@ -3,7 +3,12 @@ import "./AboutUs.scss";
 function AboutUs() {
   return (
     <section id="about" className="about-section">
-      <div className="container">
+      <img
+        src="/images/about/bg-logo-figure.svg"
+        alt=""
+        className="about-bg-logo"
+      />
+      <div className="container position-relative">
         <div className="row align-items-center g-4">
           <div className="col-lg-8">
             <p className="about-label">
@@ -34,19 +39,21 @@ function AboutUs() {
         />
 
         <div className="about-highlights">
-          <div className="about-highlight-item">
-            <span className="green-dot"></span>
-            <span>Carry linked to sustainability KPIs</span>
-          </div>
+          <div className="about-highlights-track">
+            <div className="about-highlight-item">
+              <span className="green-dot"></span>
+              <span>Carry linked to sustainability KPIs</span>
+            </div>
 
-          <div className="about-highlight-item">
-            <span className="green-dot"></span>
-            <span>Distributed ownership</span>
-          </div>
+            <div className="about-highlight-item">
+              <span className="green-dot"></span>
+              <span>Distributed ownership</span>
+            </div>
 
-          <div className="about-highlight-item">
-            <span className="green-dot"></span>
-            <span>Best-in-class governance</span>
+            <div className="about-highlight-item">
+              <span className="green-dot"></span>
+              <span>Best-in-class governance</span>
+            </div>
           </div>
         </div>
 

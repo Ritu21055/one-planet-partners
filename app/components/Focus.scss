@@ -1,6 +1,7 @@
 .focus-section {
   background: linear-gradient(to bottom, #ecf2ff 80%, #ffffff 80%);
-  padding: 80px 0;
+  min-height: 551px;
+  padding: 64px 0;
 }
 
 .focus-label {
@@ -16,30 +17,38 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-size: 13px;
-  letter-spacing: 0.08em;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   color: #64748b;
   margin-bottom: 10px;
 }
 
 .focus-dot {
-  width: 8px;
-  height: 8px;
+  width: 14px;
+  height: 14px;
   border-radius: 50%;
-  background-color: #f97316;
+  background-color: #ff8b49;
   display: inline-block;
 }
 
 .focus-heading {
-  font-size: 38px;
+  font-size: 42px;
   font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: #0c283d;
   text-align: center;
   margin-bottom: 72px;
 }
 
 .focus-card {
   position: relative;
+  max-width: 418px;
+  min-height: 250px;
+  margin: 0 auto;
   background-color: #ffffff;
   border-radius: 16px;
   box-shadow: 0 10px 30px rgba(17, 34, 51, 0.08);
@@ -48,26 +57,32 @@
   height: 100%;
 
   h3 {
-    font-size: 20px;
-    font-weight: 600;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 26px;
+    letter-spacing: 0.03em;
+    color: #0c283d;
     margin-bottom: 14px;
   }
 
   p {
-    color: #5b6777;
-    margin: 0;
+    font-family: var(--font-montserrat), sans-serif !important;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 26px;
+    letter-spacing: 0.04em;
+    color: #435d7e;
+    max-width: 320px;
+    margin: 0 auto;
   }
 }
 
 .focus-icon {
   position: absolute;
-  top: -40px;
+  top: -35px;
   left: 50%;
   transform: translateX(-50%);
   width: 80px;
-  height: 80px;
-  background-color: #ffffff;
-  border-radius: 50%;
-  padding: 12px;
-  box-shadow: 0 4px 14px rgba(17, 34, 51, 0.1);
+  height: 70px;
+  object-fit: contain;
 }

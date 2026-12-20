@@ -1,5 +1,6 @@
 .climate-section {
   background-color: #ffffff;
+  min-height: 794px;
   padding: 90px 0;
 }
 
@@ -8,30 +9,49 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-size: 13px;
-  letter-spacing: 0.08em;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+  line-height: 1;
   text-transform: uppercase;
-  font-weight: 700;
-  color: #112233;
+  font-weight: 600;
+  color: #333333;
   margin-bottom: 10px;
 }
 
 .climate-dot-small {
-  width: 8px;
-  height: 8px;
+  width: 14px;
+  height: 14px;
   border-radius: 50%;
-  background-color: #f97316;
+  background-color: #ffba7e;
   display: inline-block;
 }
 
 .climate-heading {
-  max-width: 920px;
+  max-width: 986px;
   margin: 0 auto 56px;
-  font-size: 36px;
+  font-size: 42px;
   font-weight: 700;
-  line-height: 1.25;
-  color: #112233;
+  line-height: 64px;
+  letter-spacing: 0.03em;
+  color: #0c283d;
   text-align: center;
+}
+
+.climate-slider {
+  overflow: hidden;
+  padding-top: 16px;
+  cursor: grab;
+  user-select: none;
+}
+
+.climate-track {
+  display: flex;
+  transition: transform 0.45s ease;
+}
+
+.climate-slide {
+  flex: 0 0 33.333%;
+  padding: 0 12px;
 }
 
 .climate-card {
@@ -39,9 +59,10 @@
   height: 320px;
   border-radius: 16px;
   overflow: hidden;
+  transition: transform 0.3s ease;
 }
 
-.climate-card-center {
+.climate-card:hover {
   transform: translateY(-14px);
 }
 
@@ -73,19 +94,22 @@
 .climate-dots {
   display: flex;
   justify-content: center;
-  gap: 8px;
+  gap: 44px;
   margin-top: 36px;
 }
 
 .climate-dot {
-  width: 6px;
-  height: 6px;
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: none;
   border-radius: 50%;
-  background-color: #cbd5e1;
+  background-color: rgba(5, 59, 99, 0.5);
+  cursor: pointer;
 }
 
 .climate-dot.active {
-  background-color: #112233;
+  background-color: #053b63;
 }
 
 @media (max-width: 767px) {

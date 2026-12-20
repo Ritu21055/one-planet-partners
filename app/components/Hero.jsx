@@ -30,6 +30,12 @@ export default function Hero() {
         </a>
       </div>
 
+      <div className="hero-dots">
+        <span className="hero-dot" />
+        <span className="hero-dot active" />
+        <span className="hero-dot" />
+      </div>
+
       <div className="scroll-hint">
         <img
           src="/images/banner/scroll-down.svg"

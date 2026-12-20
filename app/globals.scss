@@ -1,15 +1,18 @@
 body,
+h1,
+h2,
+h3,
+h4,
 p,
 a,
 span {
-  font-family: var(--font-body), sans-serif !important;
+  font-family: var(--font-urbanist), sans-serif !important;
 }
 
 h1,
 h2,
 h3,
 h4 {
-  font-family: var(--font-heading), sans-serif !important;
   font-weight: 600;
 }
 
@@ -19,16 +22,16 @@ body {
 }
 
 .eyebrow-dot {
-  width: 8px;
-  height: 8px;
+  width: 14px;
+  height: 14px;
   border-radius: 50%;
-  background-color: #f97316;
+  background-color: #ff8b49;
   display: inline-block;
 }
 
 .hero-section {
   position: relative;
-  min-height: 700px;
+  min-height: 824px;
   background-color: #115e59;
   background-image: url("/images/banner/banner.jpg");
   background-size: cover;
@@ -44,8 +47,10 @@ body {
   right: 8%;
   top: 50%;
   transform: translateY(-50%);
-  width: 420px;
-  opacity: 0.35;
+  width: 545px;
+  height: 539px;
+  object-fit: contain;
+  opacity: 0.5;
   pointer-events: none;
 }
 
@@ -53,10 +58,19 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
-  letter-spacing: 0.08em;
+  font-family: var(--font-montserrat), sans-serif !important;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0;
   text-transform: uppercase;
   margin-bottom: 14px;
+}
+
+.hero-eyebrow .eyebrow-dot {
+  width: 12px;
+  height: 12px;
+  background-color: #ff8b49;
 }
 
 .hero-title {
@@ -86,12 +100,12 @@ body {
 }
 
 .hero-subtitle {
-  max-width: 320px;
+  max-width: 440px;
   margin: 0;
-  font-family: var(--font-heading), sans-serif !important;
-  font-size: 20px;
-  font-weight: 500;
-  line-height: 1.45;
+  font-family: var(--font-montserrat), sans-serif !important;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 48px;
 }
 
 .hero-btn {
@@ -106,11 +120,32 @@ body {
   text-decoration: none;
 }
 
+.hero-dots {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hero-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.45);
+}
+
+.hero-dot.active {
+  background-color: #ffffff;
+}
+
 .scroll-hint {
   position: absolute;
   right: 48px;
   bottom: 40px;
-  text-align: center;
+  text-align: right;
   font-size: 12px;
 }
 
@@ -175,15 +210,4 @@ body {
   margin: 0;
 }
 
-.focus-icon {
-  position: absolute;
-  top: -40px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 80px;
-  height: 80px;
-  background-color: #ffffff;
-  border-radius: 50%;
-  padding: 12px;
-  box-shadow: 0 4px 14px rgba(17, 34, 51, 0.1);
-}
+

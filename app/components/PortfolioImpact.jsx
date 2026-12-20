@@ -3,7 +3,19 @@ import "./PortfolioImpact.scss";
 function PortfolioImpact() {
   return (
     <section id="portfolio-impact" className="impact-section">
-      <div className="container">
+      <video
+        className="impact-video"
+        autoPlay
+        loop
+        muted
+        playsInline
+        poster="/images/portfolio-impact/bg-video-thumbnail.jpg"
+      >
+        <source src="/images/portfolio-impact/bg-video.mp4" type="video/mp4" />
+      </video>
+      <div className="impact-overlay" />
+
+      <div className="container position-relative">
         <p className="impact-eyebrow">
           <span className="eyebrow-dot"></span>
           Portfolio Impact

@@ -34,7 +34,7 @@ export default function Footer() {
                   <img src="/images/social-media/mail.png" alt="" />
                   Email
                 </span>
-                <span className="footer-row-arrow">↗</span>
+                <span className="footer-row-arrow">@</span>
                 <span>info@oneplanetpartners.com</span>
               </a>
               <a href="#social" className="footer-row">

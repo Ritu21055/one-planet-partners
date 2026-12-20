@@ -1,31 +1,69 @@
 .impact-section {
+  position: relative;
+  overflow: hidden;
   background-color: #1e4b6e;
-  background-image: url("/images/portfolio-impact/bg-video-thumbnail.jpg");
-  background-size: cover;
-  background-position: center;
+  min-height: 773px;
   padding: 96px 0;
   color: #ffffff;
+}
+
+.impact-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.impact-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(60, 124, 159, 0.7) 0%,
+    rgba(113, 157, 179, 0.2) 100%
+  );
+  z-index: 1;
+}
+
+.impact-section .container {
+  z-index: 2;
 }
 
 .impact-eyebrow {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
-  letter-spacing: 0.08em;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
+}
+
+.impact-eyebrow .eyebrow-dot {
+  width: 14px;
+  height: 14px;
+  background-color: #ffba7e;
 }
 
 .impact-heading {
-  font-size: 38px;
-  font-weight: 600;
-  margin-bottom: 12px;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.03em;
+  margin-bottom: 14px;
 }
 
 .impact-subtitle {
-  font-size: 16px;
-  color: rgba(255, 255, 255, 0.9);
+  max-width: 852px;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  color: #ffffff;
   margin-bottom: 48px;
 }
 
@@ -36,23 +74,36 @@
 }
 
 .impact-card {
+  min-height: 261px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   background-color: rgba(34, 65, 95, 0.55);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.22);
-  border-radius: 14px;
+  border-radius: 16px;
   padding: 28px 22px;
+  transition: transform 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-10px);
 }
 
 .impact-card h3 {
-  font-size: 40px;
-  font-weight: 700;
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
   margin-bottom: 14px;
 }
 
 .impact-card p {
-  font-size: 13px;
-  line-height: 1.5;
-  color: rgba(255, 255, 255, 0.85);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0.02em;
+  color: #ffffff;
   margin: 0;
 }
 

@@ -30,7 +30,7 @@ function Focus() {
           <div className="col-md-4">
             <div className="focus-card">
               <img
-                src="/images/our-focus/scalable-climate-opportunity.svg"
+                src="/images/our-focus/investing-in-climate-positivity.svg"
                 alt=""
                 className="focus-icon"
               />
@@ -45,7 +45,7 @@ function Focus() {
           <div className="col-md-4">
             <div className="focus-card">
               <img
-                src="/images/our-focus/investing-in-climate-positivity.svg"
+                src="/images/our-focus/scalable-climate-opportunity.svg"
                 alt=""
                 className="focus-icon"
               />

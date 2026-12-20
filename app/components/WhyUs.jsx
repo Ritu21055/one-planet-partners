@@ -27,7 +27,7 @@ function WhyUs() {
           </div>
 
           <div className="col-md-6 col-lg-4">
-            <div className="why-card why-card-active">
+            <div className="why-card">
               <h3>Climate Knowledge &amp; Network</h3>
               <p>
                 ECube&apos;s knowledge and network in climate and sustainability

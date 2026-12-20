@@ -1,5 +1,6 @@
 .insights-section {
   background-color: #ffffff;
+  min-height: 836px;
   padding: 90px 0;
 }
 
@@ -16,32 +17,67 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 14px;
+  font-size: 18px;
   font-weight: 600;
-  letter-spacing: 0;
+  line-height: 1;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #112233;
+  color: #13364f;
   margin-bottom: 10px;
 }
 
 .insights-heading {
-  font-size: 30px;
+  font-size: 42px;
   font-weight: 700;
-  color: #112233;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  color: #0c283d;
   margin: 0;
 }
 
 .insights-all-btn {
-  padding: 10px 22px;
-  border: 1px solid #cbd5e1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 218px;
+  height: 50px;
+  border: 1px solid #07351b;
   border-radius: 999px;
-  color: #112233;
+  color: #07351b;
   text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+.insights-slider {
+  overflow: hidden;
+  padding: 8px 0 16px;
+  cursor: grab;
+  user-select: none;
+}
+
+.insights-track {
+  display: flex;
+  transition: transform 0.45s ease;
+}
+
+.insights-slide {
+  flex: 0 0 33.333%;
+  padding: 0 12px;
+}
+
+@media (max-width: 767px) {
+  .insights-slide {
+    flex: 0 0 100%;
+  }
 }
 
 .insight-card {
+  max-width: 431px;
+  min-height: 474px;
+  margin: 0 auto;
   background-color: #ffffff;
   border-radius: 16px;
   padding: 24px;
@@ -52,9 +88,20 @@
 }
 
 .insight-meta {
-  font-size: 11px;
+  font-size: 13px;
+  line-height: 24px;
   color: #64748b;
   margin-bottom: 10px;
+}
+
+.insight-meta-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #ff8b49;
+  vertical-align: middle;
+  margin: 0 8px;
 }
 
 .insight-tag {
@@ -63,17 +110,18 @@
 }
 
 .insight-title {
-  font-size: 15px;
-  font-weight: 600;
-  color: #112233;
-  line-height: 1.45;
+  font-size: 18px;
+  font-weight: 700;
+  color: #13364f;
+  line-height: 24px;
+  letter-spacing: 0.02em;
   margin-bottom: 18px;
-  min-height: 66px;
+  min-height: 72px;
 }
 
 .insight-img {
   width: 100%;
-  height: 180px;
+  height: 240px;
   object-fit: cover;
   border-radius: 10px;
   margin-bottom: 16px;
@@ -82,8 +130,11 @@
 
 .insight-link {
   margin-top: auto;
-  color: #112233;
+  font-family: var(--font-montserrat), sans-serif !important;
+  color: #07351b;
   text-decoration: none;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0;
 }

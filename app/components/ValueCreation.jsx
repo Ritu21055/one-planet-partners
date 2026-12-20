@@ -9,11 +9,13 @@ function ValueCreation() {
         <div className="value-diagram">
           <div className="value-ring-outer">
             <div className="value-ring-inner">
-              <img
-                src="/images/common/logo-icon.svg"
-                alt="One Planet Partners"
-                className="value-center-logo"
-              />
+              <div className="value-ring-core">
+                <img
+                  src="/images/footer/footer-logo.png"
+                  alt="One Planet Partners"
+                  className="value-center-logo"
+                />
+              </div>
             </div>
           </div>
 

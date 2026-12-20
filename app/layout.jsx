@@ -1,16 +1,16 @@
-import { Average_Sans, Josefin_Sans } from "next/font/google";
+import { Montserrat, Urbanist } from "next/font/google";
 import "./globals.scss";
 
-const averageSans = Average_Sans({
-  weight: "400",
-  subsets: ["latin"],
-  variable: "--font-body",
-});
-
-const josefinSans = Josefin_Sans({
+const urbanist = Urbanist({
   weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
-  variable: "--font-heading",
+  variable: "--font-urbanist",
+});
+
+const montserrat = Montserrat({
+  weight: ["400", "500", "600", "700"],
+  subsets: ["latin"],
+  variable: "--font-montserrat",
 });
 
 export const metadata = {
@@ -22,7 +22,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${averageSans.variable} ${josefinSans.variable}`}
+      className={`${urbanist.variable} ${montserrat.variable}`}
     >
       <head>
         <link
